@@ -1,0 +1,132 @@
+body{
+    background-image: url(Images/bg.JPEG);
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+.text1{
+    background-color: rgba(160, 160, 159, 0.5);
+    color: aliceblue;
+    font-family: 'Times New Roman', Times, sans-serif;
+    text-align: center;
+    border-radius: 20px;
+    position: relative;
+    top: 30vh;
+    margin-left: 50px;
+    margin-right: 50px;
+    
+}
+#p1{
+
+    font-size: 50px;
+    font-weight: bold;
+}
+#p2{
+
+    font-size: 30px;
+    font-weight: lighter;
+    margin-top: -5vh;
+
+}
+#p3{
+    font-size: 25px;
+    font-weight: normal;
+    display: block;
+    padding-left: 3vh;
+    padding-right: 3vh;
+    padding-bottom: 2vh;
+    padding-top: 2vh;
+
+}
+.header{
+    position: relative;
+    text-align: center;
+    background-color: rgba(160, 160, 159, 0.5);
+    padding: 20px;
+    color: white;
+    font-size: 20px;
+    margin: -10px;
+    margin-bottom: 10px;
+
+}
+.navbar{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 50px;
+}
+.navbar a {
+    text-decoration: none;
+    padding: 5px 10px;
+    font-weight: bold;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.navbar a:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+}
+    
+.p2{
+    position: relative;
+    display: inline-block;
+    font-family: 'Times New Roman', Times, sans-serif;
+    font-size: clamp(16px, 2vw, 20px);
+    background-color: rgb(255, 255, 255, 0.75);
+    text-align: center; 
+    color: black;
+    border: solid 2px;
+    border-radius: 10px;
+    margin: 50px
+    
+}
+.images2{
+    height: 45%;
+    width: 45%;
+    border: solid 2px;
+    border-radius: 10px;
+    margin-top: 20px
+}
+.imghead{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 50px;
+    color: black;
+    text-decoration: none;
+}
+
+button {
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    color: rgb(255, 255, 255);
+    background-color: rgba(160, 160, 159, 0.5);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: clamp(16px, 2vw, 20px); 
+    padding: 10px 20px; 
+    gap: 8px;
+    border: none;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: white;
+}
+#letsgo-btn{
+    position: fixed;
+    bottom: 30%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}
+#next-btn{
+    position: fixed;
+    bottom: 30%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+}

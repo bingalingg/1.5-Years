@@ -1,0 +1,130 @@
+body{
+    background-image: url(Images/bg.JPEG);
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+.header{
+    position: relative;
+    text-align: center;
+    background-color: rgba(160, 160, 159, 0.5);
+    padding: 20px;
+    color: white;
+    font-size: 20px;
+    margin: -10px;
+    margin-bottom: 10px;
+
+}
+.navbar{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    gap: 50px;
+}
+.navbar a {
+    text-decoration: none;
+    padding: 5px 10px;
+    font-weight: bold;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.navbar a:hover {
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+.imagesR{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    text-align: center;
+
+}
+
+.imagesR img{
+  object-fit: cover;
+    position: relative;
+    width: 300px;
+    height: 300px;
+    padding: 5px;
+  background-color: white;
+  border-radius: 15px;
+
+}
+.imagesR video{
+    object-fit: cover;
+    position: relative;
+    width: 300px;
+    height: 300px;
+    padding: 5px;
+  background-color: white;
+  border-radius: 15px;
+}
+#swim{
+    transform: rotate(-50%);
+}
+.imagesR p{
+    font-family: 'Times New Roman', Times, sans-serif;
+    font-size: 20px;
+    background-color: rgb(255, 255, 255, 0.5);
+    border: solid 2px;
+    border-radius: 15px;
+    padding: 10px;
+    border-color: white;
+}
+h1{
+    text-align: center;
+    color: white;
+
+}
+p{
+    color: white;
+    display: inline-flex;
+    left: 100%;
+}
+.info{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.info p{
+    background-color: rgb(255, 255, 255, 0.5);
+    padding: 20px;
+    border: 1px;
+    border-radius: 10px;
+    margin: 2%;
+    
+}
+.info img{
+    max-width: 300px;
+    max-height: auto;
+    border: solid 2px;
+    border-color: white;
+    margin-left: 5%;
+}
+.photo-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 16px;
+    padding: 16px
+}
+.photo-grid img{
+  width: 300px;/* Force all images to similar shape (adjust as needed) */
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  border: solid 5px;
+border-color: white;
+}
+.photo-grid video{
+  width: 300px;/* Force all images to similar shape (adjust as needed) */
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+  border: solid 5px;
+border-color: white;
+}
+
